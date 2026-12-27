@@ -18,4 +18,9 @@ Full Stack AI Engineer with 3+ years of experience building and shipping product
 
 - AI agents and LLM features in production (Vercel AI SDK, MCP, RAG)
 - Multi-tenant SaaS with Python, FastAPI, and PostgreSQL RLS
-- Side project: [Tently](https://www.tently.dev), an AI code reviewer for agent-written code, with an [open-source MCP server](https://github.com/tently-team/tently-mcp) for Claude Code and Cursor
+
+---
+
+## 📦 Open Source
+
+- [Tently](https://github.com/tently-team/tently-oss) (Jun – Dec 2026): an AI code reviewer that checks pull requests against a team's own architecture decisions, with an [MCP server](https://github.com/tently-team/tently-mcp) for Claude Code and Cursor
